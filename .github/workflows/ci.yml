@@ -69,7 +69,7 @@ jobs:
 
       # SBOM CycloneDX via syft, anexado ao job para saber o que entrou na build.
       - name: SBOM CycloneDX
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           path: services/${{ matrix.service }}
           format: cyclonedx-json
@@ -182,4 +182,4 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: actions/dependency-review-action@v5.0.0
+      - uses: actions/dependency-review-action@v5.0.1

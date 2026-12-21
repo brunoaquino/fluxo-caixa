@@ -60,7 +60,7 @@ services:
 
   keycloak:
     profiles: ["infra", "completo"]
-    image: quay.io/keycloak/keycloak:26.8.2-1
+    image: quay.io/keycloak/keycloak:26.8.4-0
     container_name: fluxo-caixa-keycloak
     command: ["start-dev", "--import-realm"]
     environment:
@@ -91,7 +91,7 @@ services:
 
   otel-lgtm:
     profiles: ["infra", "completo"]
-    image: grafana/otel-lgtm:0.40.0
+    image: grafana/otel-lgtm:0.44.0
     container_name: fluxo-caixa-otel
     ports:
       - "3000:3000"
@@ -102,7 +102,7 @@ services:
   # O log JSON do servico traz traceId, spanId e correlationId.
   alloy:
     profiles: ["infra", "completo"]
-    image: grafana/alloy:v1.21.3
+    image: grafana/alloy:v1.23.0
     container_name: fluxo-caixa-alloy
     command:
       - run
